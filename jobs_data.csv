@@ -1,0 +1,17 @@
+Date_Posted,Role,Seniority,Work_Model,Primary_Stack,Salary_USD,Region
+2026-01-10,Backend Developer,Junior,Remote,Python,65000,Global
+2026-01-14,Frontend Developer,Junior,Remote,JavaScript,62000,LATAM
+2026-01-18,Fullstack Engineer,Mid-Level,Hybrid,TypeScript,88000,North America
+2026-01-25,Data Analyst,Junior,Remote,Python,60000,Global
+2026-02-02,Software Engineer,Senior,Remote,Python,135000,North America
+2026-02-09,Frontend Developer,Mid-Level,On-Site,React,82000,Europe
+2026-02-15,Backend Developer,Mid-Level,Remote,Java,92000,LATAM
+2026-02-21,Data Scientist,Senior,Hybrid,Python,140000,North America
+2026-03-03,Fullstack Engineer,Junior,Remote,JavaScript,68000,Global
+2026-03-11,DevOps Engineer,Mid-Level,Remote,Docker/AWS,105000,Europe
+2026-03-19,Mobile Developer,Junior,Hybrid,React Native,64000,LATAM
+2026-03-26,Backend Developer,Senior,Remote,Go,138000,Global
+2026-04-05,Data Analyst,Mid-Level,Remote,SQL,78000,North America
+2026-04-12,Software Engineer,Junior,Remote,Python,67000,Global
+2026-04-20,Frontend Developer,Senior,Remote,TypeScript,125000,Europe
+2026-04-28,Fullstack Engineer,Mid-Level,Remote,Python,95000,LATAM
